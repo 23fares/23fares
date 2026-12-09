@@ -1,0 +1,8 @@
+# Hi, I'm Fares 👋
+
+I'm a Software Engineering graduate interested in AI Engineering. I build practical Python projects with LLMs, RAG, and AI agents.
+
+- 🔭 My projects include a document Q&A assistant, an HR assistant, and a CrewAI travel assistant.
+- 🌱 Improving my Python and AI development skills through hands-on projects.
+- 💻 Experience building automation tools and network applications with Go and C#.
+- 📫 [Email](mailto:faresabdallah599@gmail.com) | [LinkedIn](https://www.linkedin.com/in/fares-abdallah/)
